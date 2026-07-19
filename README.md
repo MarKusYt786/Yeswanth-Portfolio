@@ -1,6 +1,6 @@
 # MY PORTFOLIO
 
-##🚀 Live Demo
+🚀 Live Demo
 https://yeswanth-portfolio-delta.vercel.app/
 
 ### SAMPLE
